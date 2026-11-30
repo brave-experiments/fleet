@@ -18,10 +18,10 @@
     "sails-postgresql": "^5.0.1"
   },
   "devDependencies": {
-    "eslint": "5.16.0",
-    "htmlhint": "0.11.0",
+    "eslint": "10.16.0",
+    "htmlhint": "1.9.2",
     "lesshint": "6.3.6",
-    "grunt": "1.5.3",
+    "grunt": "1.6.0",
     "sails-hook-grunt": "^5.0.0"
   },
   "scripts": {
